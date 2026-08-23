@@ -1,0 +1,6 @@
+{
+  "name": "Smart Research Hub",
+  "description": "Smart Research Hub - Academic portal for R&D project tracking, weekly progress monitoring, title verification, and plagiarism prevention.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
